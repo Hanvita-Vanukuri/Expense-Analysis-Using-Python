@@ -1,0 +1,20 @@
+Command: python -m unittest -v (same test suite executed in-process for this evidence capture)
+
+test_all_amounts_missing_boundary (test_analysis.ExpenseAnalysisTests.test_all_amounts_missing_boundary) ... ok
+test_category_totals (test_analysis.ExpenseAnalysisTests.test_category_totals) ... ok
+test_duplicate_removed_and_missing_filled (test_analysis.ExpenseAnalysisTests.test_duplicate_removed_and_missing_filled) ... ok
+test_empty_dataframe_boundary (test_analysis.ExpenseAnalysisTests.test_empty_dataframe_boundary) ... ok
+test_missing_required_column (test_analysis.ExpenseAnalysisTests.test_missing_required_column) ... ok
+test_negative_and_non_numeric_amounts (test_analysis.ExpenseAnalysisTests.test_negative_and_non_numeric_amounts) ... ok
+test_none_input_boundary (test_analysis.ExpenseAnalysisTests.test_none_input_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.037s
+
+OK
+
+Original records: 16
+Cleaned records: 15
+Exact duplicate rows removed: 1
+Missing cells in original: 3
+Missing cells in cleaned: 0
